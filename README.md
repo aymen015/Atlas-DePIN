@@ -25,18 +25,18 @@ Atlas-DePIN is a community-driven initiative. If you value our mission to decent
 
 ## 🚀 Live Market Intelligence
 - **2026-10-26 — OneBullEx:** [NVIDIA GPU Supply Squeeze Pushes AI Infrastructure Toward Decentralized Networks - OneBullEx](https://news.google.com/rss/articles/CBMivAFBVV95cUxQX3RsWGlPSGZqZXdhM1BKVE5Ec3V0MS1sRHY2LWtpYzh0Rlg2Q3VubVNfRWRnaGxYUTlTLS1RYW9paHE4ek44Mjhtb3E1cFBmUkFNN3drbm9nQ19EMk9RTkdOY0NNRU9tZV8zMHM1OGhwRlRxbmFrOE54dnFMcnl6R1JSc2tvbTB4cGYtSTItVTk3eHVUMG9Bb1pna3lZQlFsc3J4ZjUxNFRuVjlOQklIdWtfQlVDdFl2NU9Hag?oc=5) **Why it matters:** This is relevant to the availability and evolution of decentralized compute infrastructure.
+- **2026-10-26 — OneBullEx:** [Gensyn AI Reinvents Machine Learning Through Decentralized Compute Networks - OneBullEx](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GdXVsbDFXSzVqb3RBeS1sVmtVZlJhRV9HRVFxYUgtc3FsX2NTT1pfTXFOdEt4ZWZEaWoxSWg4eUtPc29hNGxlbWFuMndOaUZnLVkybHpR?oc=5) **Why it matters:** This is relevant to the availability and evolution of decentralized compute infrastructure.
 - **2026-10-27 — OneBullEx:** [Gensyn AI Merges Decentralized Compute With AI Forecasting—But Does the 2026 Tape Justify Entry Now? - OneBullEx](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3JjMDdPMl9sNHVFWFdHVVNpcnJhMWdNekVjSUNpYktRVDh1YUxoN3RCNW1uTDNfV2xzNTBuaGJ3M1BXc055NzNuQXZzS0lrSWtuNEZTQXh3ZDJIS1l1eEc5YnAzZkxWblZBbVk5U1lZRUVwdElvMTNuMW0wQXNtVk9CekVzbnM?oc=5) **Why it matters:** This is a current market signal relevant to decentralized AI and DePIN compute.
-- **2026-12-11 — Yahoo Finance:** [This Week In Cloud AI - Surge In AI Demand Benefits io.net's Flexible GPU Solutions - Yahoo Finance](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRUMzUmpGbVdEVElHcUNJRnZkcnhkS0R5VERYcWNna0pkSzdqUmdYZ0FzanJ0VkhmUWhxZk81WmZKWVZfc28wUGY3eE1RT1Zpb3JrZjFPckI4SjhsU0hRNnFLUkRvQ1FISjMyU3llcFp3dFZjandDeEo0dEE0MGJfTlpVNHB1cDhmTVBRR2lGZw?oc=5) **Why it matters:** This is directly relevant to GPU capacity and decentralized AI-compute market activity.
 
 ### 🔎 Live Research Sources
 - 2026-10-26 — [OneBullEx: NVIDIA GPU Supply Squeeze Pushes AI Infrastructure Toward Decentralized Networks - OneBullEx](https://news.google.com/rss/articles/CBMivAFBVV95cUxQX3RsWGlPSGZqZXdhM1BKVE5Ec3V0MS1sRHY2LWtpYzh0Rlg2Q3VubVNfRWRnaGxYUTlTLS1RYW9paHE4ek44Mjhtb3E1cFBmUkFNN3drbm9nQ19EMk9RTkdOY0NNRU9tZV8zMHM1OGhwRlRxbmFrOE54dnFMcnl6R1JSc2tvbTB4cGYtSTItVTk3eHVUMG9Bb1pna3lZQlFsc3J4ZjUxNFRuVjlOQklIdWtfQlVDdFl2NU9Hag?oc=5)
+- 2026-10-26 — [OneBullEx: Gensyn AI Reinvents Machine Learning Through Decentralized Compute Networks - OneBullEx](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GdXVsbDFXSzVqb3RBeS1sVmtVZlJhRV9HRVFxYUgtc3FsX2NTT1pfTXFOdEt4ZWZEaWoxSWg4eUtPc29hNGxlbWFuMndOaUZnLVkybHpR?oc=5)
 - 2026-10-27 — [OneBullEx: Gensyn AI Merges Decentralized Compute With AI Forecasting—But Does the 2026 Tape Justify Entry Now? - OneBullEx](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3JjMDdPMl9sNHVFWFdHVVNpcnJhMWdNekVjSUNpYktRVDh1YUxoN3RCNW1uTDNfV2xzNTBuaGJ3M1BXc055NzNuQXZzS0lrSWtuNEZTQXh3ZDJIS1l1eEc5YnAzZkxWblZBbVk5U1lZRUVwdElvMTNuMW0wQXNtVk9CekVzbnM?oc=5)
-- 2026-12-11 — [Yahoo Finance: This Week In Cloud AI - Surge In AI Demand Benefits io.net's Flexible GPU Solutions - Yahoo Finance](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRUMzUmpGbVdEVElHcUNJRnZkcnhkS0R5VERYcWNna0pkSzdqUmdYZ0FzanJ0VkhmUWhxZk81WmZKWVZfc28wUGY3eE1RT1Zpb3JrZjFPckI4SjhsU0hRNnFLUkRvQ1FISjMyU3llcFp3dFZjandDeEo0dEE0MGJfTlpVNHB1cDhmTVBRR2lGZw?oc=5)
 
-> Sources are retrieved live from Google News RSS on **2026-12-18 UTC**. AI only ranks and summarizes verified feed items; if AI is unavailable, the bot safely falls back to the live headlines.
+> Sources are retrieved live from Google News RSS on **2026-12-19 UTC**. AI only ranks and summarizes verified feed items; if AI is unavailable, the bot safely falls back to the live headlines.
 
 ---
-*Updated on 2026-12-18 via Ayman | Atlas DePIN 🇩🇿 | [LinkedIn](https://linkedin.com/in/aymen-atlas-depin) | [Twitter](https://x.com/cotex5024)*
+*Updated on 2026-12-19 via Ayman | Atlas DePIN 🇩🇿 | [LinkedIn](https://linkedin.com/in/aymen-atlas-depin) | [Twitter](https://x.com/cotex5024)*
 
 ### 🤝 How to Contribute
 We welcome contributions from the community! Whether it's reporting a bug, improving documentation, or adding new DePIN insights, your help makes **Atlas-DePIN** stronger.
